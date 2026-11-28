@@ -223,6 +223,7 @@ import ReinterpretingExistingDataAndFirstPrinciplesResilienceEssay from "./Reint
 import UnaffectedByInstitutionalPressureEssay from "./UnaffectedByInstitutionalPressureEssay";
 import AIPlaysTheInstitutionalElephantToDeathEssay from "./AIPlaysTheInstitutionalElephantToDeathEssay";
 import InstitutionalProtectionismAndNatureScandalsEssay from "./InstitutionalProtectionismAndNatureScandalsEssay";
+import BeyondFabricationTheoreticalPovertyEssay from "./BeyondFabricationTheoreticalPovertyEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3549,6 +3550,17 @@ export default function IntegratedArticle() {
             id="toggle-article-institutionalscandals"
           >
             Essay HAU: Institutional Protectionism &amp; Nature Scandals
+          </button>
+          <button
+            onClick={() => setActiveArticle("theoreticalpoverty")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "theoreticalpoverty"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-theoreticalpoverty"
+          >
+            Essay HAV: Beyond Fabrication &amp; Theoretical Poverty
           </button>
         </div>
       </div>
@@ -10535,6 +10547,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "institutionalscandals" && (
         <InstitutionalProtectionismAndNatureScandalsEssay />
+      )}
+
+      {activeArticle === "theoreticalpoverty" && (
+        <BeyondFabricationTheoreticalPovertyEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
