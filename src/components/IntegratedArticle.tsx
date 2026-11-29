@@ -229,6 +229,7 @@ import FrontiersEmailResponseEssay from "./FrontiersEmailResponseEssay";
 import LiuYuePhilosophyVsMainstreamScienceEssay from "./LiuYuePhilosophyVsMainstreamScienceEssay";
 import FallacyOfCollectiveSupremacyAndProblemFormulationEssay from "./FallacyOfCollectiveSupremacyAndProblemFormulationEssay";
 import ModernScienceConfusingExperimentsWithResearchEssay from "./ModernScienceConfusingExperimentsWithResearchEssay";
+import FlawlessIllusionsAndIndividualGeniusEssay from "./FlawlessIllusionsAndIndividualGeniusEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3621,6 +3622,17 @@ export default function IntegratedArticle() {
             id="toggle-article-experimentsasresearch"
           >
             Essay HBA: Experiments vs Science &amp; Problem Formulation
+          </button>
+          <button
+            onClick={() => setActiveArticle("flawlessillusions")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "flawlessillusions"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-flawlessillusions"
+          >
+            Essay HBB: Flawless Illusions &amp; Individual Genius
           </button>
         </div>
       </div>
@@ -10631,6 +10643,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "experimentsasresearch" && (
         <ModernScienceConfusingExperimentsWithResearchEssay />
+      )}
+
+      {activeArticle === "flawlessillusions" && (
+        <FlawlessIllusionsAndIndividualGeniusEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
