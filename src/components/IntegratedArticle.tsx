@@ -224,6 +224,8 @@ import UnaffectedByInstitutionalPressureEssay from "./UnaffectedByInstitutionalP
 import AIPlaysTheInstitutionalElephantToDeathEssay from "./AIPlaysTheInstitutionalElephantToDeathEssay";
 import InstitutionalProtectionismAndNatureScandalsEssay from "./InstitutionalProtectionismAndNatureScandalsEssay";
 import BeyondFabricationTheoreticalPovertyEssay from "./BeyondFabricationTheoreticalPovertyEssay";
+import EpistemologicalCrisisFinalReportEssay from "./EpistemologicalCrisisFinalReportEssay";
+import FrontiersEmailResponseEssay from "./FrontiersEmailResponseEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3561,6 +3563,28 @@ export default function IntegratedArticle() {
             id="toggle-article-theoreticalpoverty"
           >
             Essay HAV: Beyond Fabrication &amp; Theoretical Poverty
+          </button>
+          <button
+            onClick={() => setActiveArticle("epistemologicalreport")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "epistemologicalreport"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-epistemologicalreport"
+          >
+            Essay HAW: Epistemological Crisis Final Report
+          </button>
+          <button
+            onClick={() => setActiveArticle("frontiersemail")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "frontiersemail"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-frontiersemail"
+          >
+            Essay HAX: Frontiers Editorial Defiance Email
           </button>
         </div>
       </div>
@@ -10551,6 +10575,14 @@ export default function IntegratedArticle() {
 
       {activeArticle === "theoreticalpoverty" && (
         <BeyondFabricationTheoreticalPovertyEssay />
+      )}
+
+      {activeArticle === "epistemologicalreport" && (
+        <EpistemologicalCrisisFinalReportEssay />
+      )}
+
+      {activeArticle === "frontiersemail" && (
+        <FrontiersEmailResponseEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
