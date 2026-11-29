@@ -226,6 +226,9 @@ import InstitutionalProtectionismAndNatureScandalsEssay from "./InstitutionalPro
 import BeyondFabricationTheoreticalPovertyEssay from "./BeyondFabricationTheoreticalPovertyEssay";
 import EpistemologicalCrisisFinalReportEssay from "./EpistemologicalCrisisFinalReportEssay";
 import FrontiersEmailResponseEssay from "./FrontiersEmailResponseEssay";
+import LiuYuePhilosophyVsMainstreamScienceEssay from "./LiuYuePhilosophyVsMainstreamScienceEssay";
+import FallacyOfCollectiveSupremacyAndProblemFormulationEssay from "./FallacyOfCollectiveSupremacyAndProblemFormulationEssay";
+import ModernScienceConfusingExperimentsWithResearchEssay from "./ModernScienceConfusingExperimentsWithResearchEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3585,6 +3588,39 @@ export default function IntegratedArticle() {
             id="toggle-article-frontiersemail"
           >
             Essay HAX: Frontiers Editorial Defiance Email
+          </button>
+          <button
+            onClick={() => setActiveArticle("liuyuephilosophy")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "liuyuephilosophy"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-liuyuephilosophy"
+          >
+            Essay HAY: Liu Yue Philosophy vs Mainstream Science
+          </button>
+          <button
+            onClick={() => setActiveArticle("collectivesupremacy")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "collectivesupremacy"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-collectivesupremacy"
+          >
+            Essay HAZ: Fallacy of Collective Supremacy &amp; Problem Formulation
+          </button>
+          <button
+            onClick={() => setActiveArticle("experimentsasresearch")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "experimentsasresearch"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-experimentsasresearch"
+          >
+            Essay HBA: Experiments vs Science &amp; Problem Formulation
           </button>
         </div>
       </div>
@@ -10583,6 +10619,18 @@ export default function IntegratedArticle() {
 
       {activeArticle === "frontiersemail" && (
         <FrontiersEmailResponseEssay />
+      )}
+
+      {activeArticle === "liuyuephilosophy" && (
+        <LiuYuePhilosophyVsMainstreamScienceEssay />
+      )}
+
+      {activeArticle === "collectivesupremacy" && (
+        <FallacyOfCollectiveSupremacyAndProblemFormulationEssay />
+      )}
+
+      {activeArticle === "experimentsasresearch" && (
+        <ModernScienceConfusingExperimentsWithResearchEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
