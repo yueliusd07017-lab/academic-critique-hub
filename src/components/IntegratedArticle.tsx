@@ -236,6 +236,7 @@ import IAskAiPsychologyAndConversationalLogicEssay from "./IAskAiPsychologyAndCo
 import WaveMechanicsVsPseudoScientificDenialEssay from "./WaveMechanicsVsPseudoScientificDenialEssay";
 import ImpedanceMatchingFallacyAndWaveMechanicsEleganceEssay from "./ImpedanceMatchingFallacyAndWaveMechanicsEleganceEssay";
 import PeerReviewMythosAndRawDataAuditingFallacyEssay from "./PeerReviewMythosAndRawDataAuditingFallacyEssay";
+import NaturePlaygroundAndPeerReviewFarceEssay from "./NaturePlaygroundAndPeerReviewFarceEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3705,6 +3706,17 @@ export default function IntegratedArticle() {
             id="toggle-article-peerreviewmythos"
           >
             Essay HBH: Peer Review Mythos &amp; Raw Data Auditing Fallacy
+          </button>
+          <button
+            onClick={() => setActiveArticle("natureplay")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "natureplay"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-natureplay"
+          >
+            Essay HBI: Nature Playground &amp; Peer Review Farce
           </button>
         </div>
       </div>
@@ -10743,6 +10755,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "peerreviewmythos" && (
         <PeerReviewMythosAndRawDataAuditingFallacyEssay />
+      )}
+
+      {activeArticle === "natureplay" && (
+        <NaturePlaygroundAndPeerReviewFarceEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
