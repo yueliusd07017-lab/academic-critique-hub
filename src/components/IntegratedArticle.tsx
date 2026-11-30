@@ -232,6 +232,10 @@ import ModernScienceConfusingExperimentsWithResearchEssay from "./ModernScienceC
 import FlawlessIllusionsAndIndividualGeniusEssay from "./FlawlessIllusionsAndIndividualGeniusEssay";
 import OriginalIntentionFallacyAndReformCorruptionEssay from "./OriginalIntentionFallacyAndReformCorruptionEssay";
 import HeisenbergUncertaintyPrincipleCritiqueAndQuantumMeasurementEssay from "./HeisenbergUncertaintyPrincipleCritiqueAndQuantumMeasurementEssay";
+import IAskAiPsychologyAndConversationalLogicEssay from "./IAskAiPsychologyAndConversationalLogicEssay";
+import WaveMechanicsVsPseudoScientificDenialEssay from "./WaveMechanicsVsPseudoScientificDenialEssay";
+import ImpedanceMatchingFallacyAndWaveMechanicsEleganceEssay from "./ImpedanceMatchingFallacyAndWaveMechanicsEleganceEssay";
+import PeerReviewMythosAndRawDataAuditingFallacyEssay from "./PeerReviewMythosAndRawDataAuditingFallacyEssay";
 
 export default function IntegratedArticle() {
   const [activeArticle, setActiveArticle] = useState<string>("asymmetry");
@@ -3657,6 +3661,50 @@ export default function IntegratedArticle() {
             id="toggle-article-heisenbergcritique"
           >
             Essay HBD: Heisenberg Uncertainty &amp; Quantum Measurement
+          </button>
+          <button
+            onClick={() => setActiveArticle("iaskailogic")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "iaskailogic"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-iaskailogic"
+          >
+            Essay HBE: AI Conversational Logic &amp; Sycophancy
+          </button>
+          <button
+            onClick={() => setActiveArticle("wavevsdenial")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "wavevsdenial"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-wavevsdenial"
+          >
+            Essay HBF: Wave Mechanics vs Pseudoscience
+          </button>
+          <button
+            onClick={() => setActiveArticle("impedancematchingfallacy")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "impedancematchingfallacy"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-impedancematchingfallacy"
+          >
+            Essay HBG: Impedance Matching Fallacy &amp; Wave Mechanics
+          </button>
+          <button
+            onClick={() => setActiveArticle("peerreviewmythos")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "peerreviewmythos"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-peerreviewmythos"
+          >
+            Essay HBH: Peer Review Mythos &amp; Raw Data Auditing Fallacy
           </button>
         </div>
       </div>
@@ -10679,6 +10727,22 @@ export default function IntegratedArticle() {
 
       {activeArticle === "heisenbergcritique" && (
         <HeisenbergUncertaintyPrincipleCritiqueAndQuantumMeasurementEssay />
+      )}
+
+      {activeArticle === "iaskailogic" && (
+        <IAskAiPsychologyAndConversationalLogicEssay />
+      )}
+
+      {activeArticle === "wavevsdenial" && (
+        <WaveMechanicsVsPseudoScientificDenialEssay />
+      )}
+
+      {activeArticle === "impedancematchingfallacy" && (
+        <ImpedanceMatchingFallacyAndWaveMechanicsEleganceEssay />
+      )}
+
+      {activeArticle === "peerreviewmythos" && (
+        <PeerReviewMythosAndRawDataAuditingFallacyEssay />
       )}
 
       <div className="mt-8 pt-8 border-t border-gray-150 space-y-4" id="substack-cta-block">
