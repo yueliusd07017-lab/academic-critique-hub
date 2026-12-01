@@ -102,6 +102,7 @@ import WhereIsTheRefutationEssay from "./WhereIsTheRefutationEssay";
 import CargoCultScienceTestEssay from "./CargoCultScienceTestEssay";
 import NewDarkAgeAcademiaEssay from "./NewDarkAgeAcademiaEssay";
 import ModernScientificDarknessVsMedievalOrthodoxyEssay from "./ModernScientificDarknessVsMedievalOrthodoxyEssay";
+import ThePublicationEconomyBubbleEssay from "./ThePublicationEconomyBubbleEssay";
 import TragedyCognitiveCommonsAcademicGamesEssay from "./TragedyCognitiveCommonsAcademicGamesEssay";
 import PaperMillsLegitimateCommercialTransactionsEssay from "./PaperMillsLegitimateCommercialTransactionsEssay";
 import ReviewerSelfCitationAndTransparencyParadoxEssay from "./ReviewerSelfCitationAndTransparencyParadoxEssay";
@@ -2142,6 +2143,18 @@ export default function IntegratedArticle() {
             Essay HBJ: 现代科学的黑暗与中世纪经院哲学的对照：同行评审的结构性共谋与学术教条主义
           </button>
           <button
+            onClick={() => setActiveArticle("publicationbubble")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
+              activeArticle === "publicationbubble"
+                ? "bg-rose-955 text-white shadow-sm animate-pulse"
+                : "text-rose-900 hover:bg-rose-50 hover:text-rose-955"
+            }`}
+            id="toggle-article-publicationbubble"
+          >
+            <Sparkles className="w-4 h-4 shrink-0 text-rose-550 animate-pulse" />
+            Essay HBK: The Publication Economy Bubble, Naive Empiricism &amp; OA Scapegoating
+          </button>
+          <button
             onClick={() => setActiveArticle("tragedycognitivecommons")}
             className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
               activeArticle === "tragedycognitivecommons"
@@ -3741,6 +3754,17 @@ export default function IntegratedArticle() {
             id="toggle-article-modernscientificdarkness-master"
           >
             Essay HBJ: 现代科学的黑暗与中世纪经院哲学的对照：同行评审的结构性共谋与学术教条主义
+          </button>
+          <button
+            onClick={() => setActiveArticle("publicationbubble")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "publicationbubble"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-publicationbubble-master"
+          >
+            Essay HBK: The Publication Economy Bubble, Naive Empiricism &amp; OA Scapegoating
           </button>
         </div>
       </div>
@@ -10243,6 +10267,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "modernscientificdarkness" && (
         <ModernScientificDarknessVsMedievalOrthodoxyEssay />
+      )}
+
+      {activeArticle === "publicationbubble" && (
+        <ThePublicationEconomyBubbleEssay />
       )}
 
       {activeArticle === "tragedycognitivecommons" && (
