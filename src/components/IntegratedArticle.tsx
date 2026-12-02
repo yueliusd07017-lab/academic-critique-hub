@@ -104,6 +104,7 @@ import NewDarkAgeAcademiaEssay from "./NewDarkAgeAcademiaEssay";
 import ModernScientificDarknessVsMedievalOrthodoxyEssay from "./ModernScientificDarknessVsMedievalOrthodoxyEssay";
 import ThePublicationEconomyBubbleEssay from "./ThePublicationEconomyBubbleEssay";
 import CargoCultSyndromeAppliedScienceEssay from "./CargoCultSyndromeAppliedScienceEssay";
+import TalentSortingTrapOfAcademiaEssay from "./TalentSortingTrapOfAcademiaEssay";
 import TragedyCognitiveCommonsAcademicGamesEssay from "./TragedyCognitiveCommonsAcademicGamesEssay";
 import PaperMillsLegitimateCommercialTransactionsEssay from "./PaperMillsLegitimateCommercialTransactionsEssay";
 import ReviewerSelfCitationAndTransparencyParadoxEssay from "./ReviewerSelfCitationAndTransparencyParadoxEssay";
@@ -2168,6 +2169,18 @@ export default function IntegratedArticle() {
             Essay HBL: The Cargo Cult Syndrome of Applied Science: Right by Consensus &amp; Bankrupt in Theory
           </button>
           <button
+            onClick={() => setActiveArticle("talentsorting")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
+              activeArticle === "talentsorting"
+                ? "bg-rose-955 text-white shadow-sm animate-pulse"
+                : "text-rose-900 hover:bg-rose-50 hover:text-rose-955"
+            }`}
+            id="toggle-article-talentsorting"
+          >
+            <Sparkles className="w-4 h-4 shrink-0 text-rose-550 animate-pulse" />
+            Essay HBM: The Talent Sorting Trap of Academia: Rote Learners &amp; Fundamental Errors vs. Salami Slicing
+          </button>
+          <button
             onClick={() => setActiveArticle("tragedycognitivecommons")}
             className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
               activeArticle === "tragedycognitivecommons"
@@ -3789,6 +3802,17 @@ export default function IntegratedArticle() {
             id="toggle-article-cargocultsyndrome-master"
           >
             Essay HBL: The Cargo Cult Syndrome of Applied Science: Right by Consensus &amp; Bankrupt in Theory
+          </button>
+          <button
+            onClick={() => setActiveArticle("talentsorting")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "talentsorting"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-talentsorting-master"
+          >
+            Essay HBM: The Talent Sorting Trap of Academia: Rote Learners &amp; Fundamental Errors vs. Salami Slicing
           </button>
         </div>
       </div>
@@ -10299,6 +10323,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "cargocultsyndrome" && (
         <CargoCultSyndromeAppliedScienceEssay />
+      )}
+
+      {activeArticle === "talentsorting" && (
+        <TalentSortingTrapOfAcademiaEssay />
       )}
 
       {activeArticle === "tragedycognitivecommons" && (
