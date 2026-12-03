@@ -107,6 +107,7 @@ import CargoCultSyndromeAppliedScienceEssay from "./CargoCultSyndromeAppliedScie
 import TalentSortingTrapOfAcademiaEssay from "./TalentSortingTrapOfAcademiaEssay";
 import QuantumMechanicsNaturalEvolutionEssay from "./QuantumMechanicsNaturalEvolutionEssay";
 import ImpedanceMatchingDelusionEssay from "./ImpedanceMatchingDelusionEssay";
+import DoubleSlitLogicOverAlchemicalExperimentsEssay from "./DoubleSlitLogicOverAlchemicalExperimentsEssay";
 import TragedyCognitiveCommonsAcademicGamesEssay from "./TragedyCognitiveCommonsAcademicGamesEssay";
 import PaperMillsLegitimateCommercialTransactionsEssay from "./PaperMillsLegitimateCommercialTransactionsEssay";
 import ReviewerSelfCitationAndTransparencyParadoxEssay from "./ReviewerSelfCitationAndTransparencyParadoxEssay";
@@ -2207,6 +2208,18 @@ export default function IntegratedArticle() {
             Essay HBO: The Great Impedance Matching Delusion: Valid Circuit Theory vs. Erroneous Microwave Absorption Cargo Cult
           </button>
           <button
+            onClick={() => setActiveArticle("doubleslitlogics")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
+              activeArticle === "doubleslitlogics"
+                ? "bg-rose-955 text-white shadow-sm animate-pulse"
+                : "text-rose-900 hover:bg-rose-50 hover:text-rose-955"
+            }`}
+            id="toggle-article-doubleslitlogics"
+          >
+            <Sparkles className="w-4 h-4 shrink-0 text-rose-550 animate-pulse" />
+            Essay HBP: Double-Slit Fallacies, Alchemical Experiments, and the Primacy of Logical Speculation Over Experiment
+          </button>
+          <button
             onClick={() => setActiveArticle("tragedycognitivecommons")}
             className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold uppercase transition tracking-wider cursor-pointer ${
               activeArticle === "tragedycognitivecommons"
@@ -3861,6 +3874,17 @@ export default function IntegratedArticle() {
             id="toggle-article-impedancedelusion-master"
           >
             Essay HBO: The Great Impedance Matching Delusion: Valid Circuit Theory vs. Erroneous Microwave Absorption Cargo Cult
+          </button>
+          <button
+            onClick={() => setActiveArticle("doubleslitlogics")}
+            className={`flex items-center justify-center gap-2 py-3 px-4 rounded-lg font-sans text-xs font-bold transition tracking-wide cursor-pointer ${
+              activeArticle === "doubleslitlogics"
+                ? "bg-slate-900 text-white shadow-sm"
+                : "text-slate-900 hover:bg-slate-100 hover:text-slate-950"
+            }`}
+            id="toggle-article-doubleslitlogics-master"
+          >
+            Essay HBP: Double-Slit Fallacies, Alchemical Experiments, and the Primacy of Logical Speculation Over Experiment
           </button>
         </div>
       </div>
@@ -10383,6 +10407,10 @@ export default function IntegratedArticle() {
 
       {activeArticle === "impedancedelusion" && (
         <ImpedanceMatchingDelusionEssay />
+      )}
+
+      {activeArticle === "doubleslitlogics" && (
+        <DoubleSlitLogicOverAlchemicalExperimentsEssay />
       )}
 
       {activeArticle === "tragedycognitivecommons" && (
